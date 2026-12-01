@@ -1,3 +1,10 @@
+- year: 2027
+  title: "Autonomous agent-driven exploration of quantum computing for computational fluid dynamics"
+  venue: "AIAA SciTech Forum 2027, Special Session: Quantum Computing for Fluid Dynamics, Orlando"
+  type: talk
+  highlight: true
+  note: "Invited talk · January 14, 2027 (upcoming)"
+
 - year: 2026
   title: "A multicolor coupled level set and volume-of-fluid framework for controlled coalescence of drops and bubbles in two-phase flow simulations"
   venue: "Journal of Computational Physics, 569, 115529"
