@@ -32,6 +32,12 @@
   type: manuscript
   note: "Under revision"
 
+- year: 2026
+  title: "Nabla: AI-agent-assisted GPU quantum-circuit simulation for fluid dynamics"
+  venue: 79th APS DFD, Orlando
+  type: talk
+  url: "https://dfd-meeting.aps.org/dfd/2026/events/L42/3"
+
 - year: 2025
   title: "Exploring low-rank structures in shallow water equations using quantum tensor networks"
   venue: 78th APS DFD, Houston
